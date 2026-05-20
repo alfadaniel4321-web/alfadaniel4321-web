@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi there 👋, I'm Alfa Daniel
 
-<!--
-**alfadaniel4321-web/alfadaniel4321-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+💻 Passionate Frontend Developer  
+🌱 Currently learning React and modern web development  
+🎨 Interested in creating clean and creative websites  
+📚 Exploring JavaScript, APIs, and UI/UX design  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- HTML5  
+- CSS3  
+- JavaScript  
+- React.js  
+- Tailwind CSS  
+- Git & GitHub  
+
+---
+
+## 📂 Projects
+### 🌟 Portfolio Website
+Personal portfolio built using React and Tailwind CSS.
+
+### 🎮 Memory Game
+Interactive memory game for kids and adults.
+
+---
+
+## 📈 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alfadaniel4321-web&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alfadaniel4321-web&layout=compact&theme=tokyonight)
+
+---
+
+## 📫 Connect With Me
+- 📧 Email: alfadaniel.4321@gmail.com
+- 💼 GitHub: https://github.com/alfadaniel4321-web
+
+---
+
+## ⚡ Fun Fact
+I enjoy building creative websites and learning new technologies every day 🚀
